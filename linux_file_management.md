@@ -1,5 +1,7 @@
 # Linux Fundamentals — File Management, Manipulation & Text Editors
 
+> **Source:** [Linux Essentials for Ethical Hackers - Full InfoSec Course (HackerSploit / freeCodeCamp)](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=532s) — *File Management & Manipulation* (`00:08:52` – `00:32:18`)
+>
 > **Focus:** Essential Linux CLI commands for navigating filesystems, managing files/directories, and editing files on servers in Cyber Security & Penetration Testing.
 
 ---

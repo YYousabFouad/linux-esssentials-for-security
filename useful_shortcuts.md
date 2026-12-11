@@ -1,4 +1,4 @@
-tt# Useful Linux Keyboard Shortcuts
+# Useful Linux Keyboard Shortcuts
 
 > **Source:** [Linux Essentials for Ethical Hackers - Full InfoSec Course (HackerSploit / freeCodeCamp)](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=116s) — *Useful Keyboard Shortcuts* (`00:01:56` – `00:08:52`)
 
