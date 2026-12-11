@@ -54,3 +54,19 @@ These are the global desktop and terminal keyboard shortcuts covered in the cour
 - **Autocomplete Paths & Files (`Tab` / Double `Tab`)**
   - Pressing **`Tab` once** autocompletes a file or directory name if the characters typed uniquely identify it.
   - Pressing **`Tab` twice** displays a list of possible matching files or directories so you can refine your input.
+
+---
+
+## Key Takeaways & Self-Check
+
+- Global desktop and window shortcuts (`Ctrl + Alt + T` / `Super + T`, `Super + Arrow Keys`, `Ctrl + Shift + W`) let you launch, tile, and close terminals without reaching for the mouse.
+- Terminal shell controls keep long sessions manageable: `Ctrl + L` clears the screen, `Ctrl + C` terminates a foreground process, and `Ctrl + Z` suspends a process in memory without killing it.
+- Command history (`Up Arrow`) and autocompletion (`Tab` for a unique match, double `Tab` to list multiple candidates) speed up CLI navigation and prevent typos.
+- **Self-check:**
+  1. What is the difference between `Ctrl + C` and `Ctrl + Z` when a command is running in the foreground?
+  2. What happens when you press `Tab` once versus twice while typing a file or directory path?
+  3. Which keyboard shortcuts open a terminal on Ubuntu versus Debian, and how do you tile windows to the left or right?
+
+---
+
+[← Previous: Introduction](01_introduction.md) | [Course Index](README.md) | [Next: File Management & Manipulation →](03_file_management_and_manipulation.md)

@@ -280,3 +280,19 @@ Unlike `nano` or Notepad where typing immediately inserts text, `vim` is a **mod
 | `:q` | **Quit** (only works if no unsaved changes exist) |
 | `:wq` or `:x` or `ZZ` | **Save and quit** |
 | `:q!` | **Force quit without saving** (discards all changes) |
+
+---
+
+## Key Takeaways & Self-Check
+
+- Navigate and inspect filesystems efficiently with `pwd`, `cd` (`..`, `~`, absolute paths), and daily `ls` combinations such as `ls -la`, `ls -lah`, `ls -latr`, and `ls -ld`.
+- Create, read, write, copy, move/rename, and delete files and directories using `touch`, `echo` (`>` overwrite vs. `>>` append), `cat`, `cp`, `mv`, `mkdir`, `rmdir`, and `rm` (`rm -r` for non-empty directories).
+- Use `nano` (`Ctrl + O` to save, `Ctrl + X` to exit) for quick edits, and master `vi`/`vim`'s core modes (`Esc` for Normal, `i`/`a`/`o` for Insert, `:` for Command-Line) plus `:w`, `:q`, `:wq`, and `:q!` since `vi` is pre-installed on nearly every Linux server.
+- **Self-check:**
+  1. What is the difference between `echo "data" > fileName` and `echo "data" >> fileName`?
+  2. Which `ls` flag combination lists all files (including hidden dotfiles) in long format with the most recently modified files at the bottom?
+  3. In `vim`, how do you return to Normal Mode and force quit without saving changes?
+
+---
+
+[← Previous: Useful Keyboard Shortcuts](02_useful_shortcuts.md) | [Course Index](README.md) | [Next: File & Directory Permissions →](04_file_and_directory_permissions.md)

@@ -185,4 +185,4 @@ ls -l test/        # test.sh inside is now also -rwxrwxrwx
 
 ---
 
-[← Previous: File Management & Manipulation](linux_file_management.md) | [Course Index](README.md) | [Next: File & Directory Ownership →](05_file_and_directory_ownership.md)
+[← Previous: File Management & Manipulation](03_file_management_and_manipulation.md) | [Course Index](README.md) | [Next: File & Directory Ownership →](05_file_and_directory_ownership.md)

@@ -56,4 +56,4 @@ You have three practical ways to practice Linux as a beginner or penetration tes
 
 ---
 
-[Course Index](README.md) | [Next: Useful Keyboard Shortcuts →](useful_shortcuts.md)
+[Course Index](README.md) | [Next: Useful Keyboard Shortcuts →](02_useful_shortcuts.md)

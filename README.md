@@ -12,8 +12,8 @@
 | # | Topic & Notes | Video Timestamp | Key Tools & Concepts |
 | :-: | :--- | :---: | :--- |
 | 01 | [Introduction](01_introduction.md) | [00:00:00](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=0s) | Pareto 80/20 approach, Kali/Parrot/Ubuntu, VM & server lab setup |
-| 02 | [Useful Keyboard Shortcuts](useful_shortcuts.md) | [00:01:56](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=116s) | `Ctrl+Alt+T`, `Super+Arrows`, `Ctrl+L`, `Ctrl+C`, `Ctrl+Z`, `Tab` completion |
-| 03 | [File Management & Manipulation](linux_file_management.md) | [00:08:52](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=532s) | `pwd`, `cd`, `ls` flags, `touch`, `echo`, `cat`, `cp`, `mv`, `rm`, `mkdir`, `nano`, `vi`/`vim` |
+| 02 | [Useful Keyboard Shortcuts](02_useful_shortcuts.md) | [00:01:56](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=116s) | `Ctrl+Alt+T`, `Super+Arrows`, `Ctrl+L`, `Ctrl+C`, `Ctrl+Z`, `Tab` completion |
+| 03 | [File Management & Manipulation](03_file_management_and_manipulation.md) | [00:08:52](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=532s) | `pwd`, `cd`, `ls` flags, `touch`, `echo`, `cat`, `cp`, `mv`, `rm`, `mkdir`, `nano`, `vi`/`vim` |
 | 04 | [File & Directory Permissions](04_file_and_directory_permissions.md) | [00:32:18](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=1938s) | `rwx` triplets, symbolic vs. octal `chmod`, recursive `-R`, directory `x` bit |
 | 05 | [File & Directory Ownership](05_file_and_directory_ownership.md) | [00:55:22](https://www.youtube.com/watch?v=1hvVcEhcbLM&t=3322s) | `chown`, `chgrp`, `groups`, user vs. group ownership auditing |
 
